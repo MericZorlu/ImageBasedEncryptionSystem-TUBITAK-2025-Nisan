@@ -355,7 +355,3 @@ Gelişmiş ayarlara erişmek için geliştirici modunu etkinleştirin:
 ## Lisans
 
 Bu projenin lisans bilgileri için LICENSE dosyasına bakınız.
-
-## İletişim
-
-Proje ile ilgili sorularınız için [iletişim-bilgileri] adresinden iletişime geçebilirsiniz. 
