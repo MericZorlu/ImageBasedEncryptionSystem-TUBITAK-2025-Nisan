@@ -271,11 +271,10 @@ namespace ImageBasedEncryptionSystem.UI.Forms
             SetFormattedText(rtbAbout, "👥 Proje Ekibi:", Color.LightGreen, true, 12);
             rtbAbout.AppendText("\r\n");
             rtbAbout.SelectionColor = Color.LightYellow;
-            rtbAbout.AppendText("👨‍💼 Proje Lideri: Yusuf KAÇAR\r\n");
+            rtbAbout.AppendText("👨‍💼 Proje Lideri: Meriç ZORLU\r\n");
             rtbAbout.SelectionColor = Color.LightYellow;
             rtbAbout.AppendText("👨‍💻 Geliştirici: Meriç ZORLU\r\n");
-            rtbAbout.SelectionColor = Color.LightYellow;
-            rtbAbout.AppendText("👥 Sunum ve Detaylar: Ayberk GEZGİN, Yıldız KUNAK, Dilay Z. METİN");
+
 
             // DevMode tab içeriği
             SetFormattedText(rtbDevMode, "🛠️ Geliştirici Modu 🛠️", Color.Cyan, true, 14);
